@@ -1953,14 +1953,8 @@ Emmanuel Garcia | Team 104 | RAS 304 – Fall 2026
 <hr>
 <h2 id="1-microcontroller-selection">1. Microcontroller Selection</h2>
 <h3 id="pic18f57q43-curiosity-nano">PIC18F57Q43 Curiosity Nano</h3>
-<p align="center">
-  <a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="pic18f57q43.png" data-desc-position="bottom"><img src="pic18f57q43.png" width="450" alt="PIC18F57Q43 Curiosity Nano"></a>
-</p>
-
-<p align="center">
-  <em>Figure 1. PIC18F57Q43 Curiosity Nano development board.</em>
-</p>
-
+<p><a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../pic18f57q43.png" data-desc-position="bottom"><img alt="PIC18F57Q43 Curiosity Nano" src="../pic18f57q43.png"></a></p>
+<p><em>Figure 1. PIC18F57Q43 Curiosity Nano development board.</em></p>
 <p>The PIC18F57Q43 Curiosity Nano was selected as the primary controller for the Gripper Actuation Node.</p>
 <p>The microcontroller provides digital inputs and outputs, timers, PWM peripherals, and UART communication capabilities required for embedded motor control and subsystem integration.</p>
 <h3 id="microcontroller-specifications">Microcontroller Specifications</h3>
@@ -2016,7 +2010,7 @@ Emmanuel Garcia | Team 104 | RAS 304 – Fall 2026
 <p>The microcontroller is responsible for:</p>
 <ul>
 <li>Generating motor direction signals.</li>
-<li>Generating PWM control signals through the configured GPIO.</li>
+<li>Generating software-controlled PWM signals.</li>
 <li>Implementing forward, reverse, and stop operations.</li>
 <li>Controlling motor operation timing.</li>
 <li>Transmitting motor operation information through UART.</li>
@@ -2073,26 +2067,14 @@ Emmanuel Garcia | Team 104 | RAS 304 – Fall 2026
 <p>The Cytron MD13S was considered during the initial design stage because it provides bidirectional DC motor control and PWM compatibility.</p>
 <p>The module provides a convenient motor control solution. However, the project later transitioned toward a motor driver integrated into the custom PCB.</p>
 <h3 id="pcb-selection-l298hn">PCB Selection – L298HN</h3>
-<p align="center">
-  <a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="l298hn.png" data-desc-position="bottom"><img src="l298hn.png" width="300" alt="L298HN Motor Driver"></a>
-</p>
-
-<p align="center">
-  <em>Figure 2. L298HN motor driver selected during PCB development.</em>
-</p>
-
+<p><a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../l298hn.png" data-desc-position="bottom"><img alt="L298HN Motor Driver" src="../l298hn.png"></a></p>
+<p><em>Figure 2. L298HN motor driver selected during PCB development.</em></p>
 <p>The L298HN was selected during the PCB design stage because it provides H-bridge motor control capabilities and supports bidirectional DC motor operation.</p>
 <p>The component was incorporated into the electrical schematic and PCB layout.</p>
 <p>However, the L298HN was not available within the required project timeline, preventing its installation in the final prototype.</p>
 <h3 id="final-selection-fan8100n">Final Selection – FAN8100N</h3>
-<p align="center">
-  <a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="fan8100n.png" data-desc-position="bottom"><img src="fan8100n.png" width="300" alt="FAN8100N Motor Driver"></a>
-</p>
-
-<p align="center">
-  <em>Figure 3. FAN8100N motor driver used in the final prototype.</em>
-</p>
-
+<p><a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../fan8100n.png" data-desc-position="bottom"><img alt="FAN8100N Motor Driver" src="../fan8100n.png"></a></p>
+<p><em>Figure 3. FAN8100N motor driver used in the final prototype.</em></p>
 <div style="border-left: 5px solid #FFC627; background: rgba(255,198,39,0.08); padding: 18px; border-radius: 5px; margin: 20px 0;">
 
 <strong>Final Hardware Modification</strong>
@@ -2139,46 +2121,22 @@ Due to the delivery constraints of the L298HN, the FAN8100N was selected as a re
 <p>Several actuator alternatives were considered during the initial design process.</p>
 <p>The selected motor needed to provide controlled mechanical movement, bidirectional operation, and compatibility with the embedded motor control system.</p>
 <h3 id="alternative-1-hobby-130-dc-motor">Alternative 1 – Hobby 130 DC Motor</h3>
-<p align="center">
-  <a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="Image-Hobby130.png" data-desc-position="bottom"><img src="Image-Hobby130.png" width="250" alt="Hobby 130 DC Motor"></a>
-</p>
-
-<p align="center">
-  <em>Figure 4. Hobby 130 DC motor.</em>
-</p>
-
+<p><a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../Image-Hobby130.png" data-desc-position="bottom"><img alt="Hobby 130 DC Motor" src="../Image-Hobby130.png"></a></p>
+<p><em>Figure 4. Hobby 130 DC motor.</em></p>
 <p>The Hobby 130 DC motor provides a compact and inexpensive actuation solution. However, a basic motor without additional gearing may not provide the controlled speed and torque required for gripping applications.</p>
 <h3 id="alternative-2-nema-17-stepper-motor">Alternative 2 – NEMA 17 Stepper Motor</h3>
-<p align="center">
-  <a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="Image-NEMA17.png" data-desc-position="bottom"><img src="Image-NEMA17.png" width="250" alt="NEMA 17 Stepper Motor"></a>
-</p>
-
-<p align="center">
-  <em>Figure 5. NEMA 17 stepper motor.</em>
-</p>
-
+<p><a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../Image-NEMA17.png" data-desc-position="bottom"><img alt="NEMA 17 Stepper Motor" src="../Image-NEMA17.png"></a></p>
+<p><em>Figure 5. NEMA 17 stepper motor.</em></p>
 <p>The NEMA 17 stepper motor provides controlled incremental movement and positioning capabilities.</p>
 <p>However, it requires a different motor driver and control method compared with a brushed DC motor. Its size and integration requirements were also considerations during component selection.</p>
 <h3 id="alternative-3-pololu-25d-gearmotor">Alternative 3 – Pololu 25D Gearmotor</h3>
-<p align="center">
-  <a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="Image-Pololu25D.png" data-desc-position="bottom"><img src="Image-Pololu25D.png" width="300" alt="Pololu 25D Gearmotor"></a>
-</p>
-
-<p align="center">
-  <em>Figure 6. Pololu 25D DC gearmotor.</em>
-</p>
-
+<p><a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../Image-Pololu25D.png" data-desc-position="bottom"><img alt="Pololu 25D Gearmotor" src="../Image-Pololu25D.png"></a></p>
+<p><em>Figure 6. Pololu 25D DC gearmotor.</em></p>
 <p>The Pololu 25D gearmotor was considered because its geared output provides reduced rotational speed and increased output torque compared with an ungeared motor.</p>
 <p>It was selected during the initial design stage before the final actuator was changed.</p>
 <h3 id="final-selection-es-motor-25sg-370ca-78-en">Final Selection – ES Motor 25SG-370CA-78-EN</h3>
-<p align="center">
-  <a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="dc-gearmotor.png" data-desc-position="bottom"><img src="dc-gearmotor.png" width="350" alt="ES Motor DC Gearmotor"></a>
-</p>
-
-<p align="center">
-  <em>Figure 7. Final ES Motor DC gearmotor with integrated encoder.</em>
-</p>
-
+<p><a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../dc-gearmotor.png" data-desc-position="bottom"><img alt="ES Motor DC Gearmotor" src="../dc-gearmotor.png"></a></p>
+<p><em>Figure 7. Final ES Motor DC gearmotor with integrated encoder.</em></p>
 <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(120px, 1fr)); gap: 12px; margin: 20px 0;">
 
 <div style="border: 1px solid #999; border-top: 4px solid #8C1D40; border-radius: 8px; padding: 15px; text-align: center;">
@@ -2260,7 +2218,7 @@ Feedback Capability
 <tr>
 <td style="text-align: left;">Hobby 130</td>
 <td style="text-align: left;">Compact and inexpensive</td>
-<td style="text-align: left;">Requires additional gearing for controlled actuation</td>
+<td style="text-align: left;">Requires additional gearing</td>
 <td style="text-align: left;">Alternative</td>
 </tr>
 <tr>
@@ -2290,14 +2248,8 @@ Feedback Capability
 <hr>
 <h2 id="4-voltage-regulator-selection">4. Voltage Regulator Selection</h2>
 <h3 id="lm7805-linear-voltage-regulator">LM7805 Linear Voltage Regulator</h3>
-<p align="center">
-  <a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="lm7805.png" data-desc-position="bottom"><img src="lm7805.png" width="250" alt="LM7805 Voltage Regulator"></a>
-</p>
-
-<p align="center">
-  <em>Figure 8. LM7805 linear voltage regulator.</em>
-</p>
-
+<p><a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../lm7805.png" data-desc-position="bottom"><img alt="LM7805 Voltage Regulator" src="../lm7805.png"></a></p>
+<p><em>Figure 8. LM7805 linear voltage regulator.</em></p>
 <p>The LM7805 was selected in the hardware design to provide a regulated 5 V supply for compatible logic circuitry.</p>
 <p>Voltage regulation is necessary because the motor and supporting electronic components require appropriate operating voltages.</p>
 <table>
@@ -2336,36 +2288,18 @@ Feedback Capability
 <h2 id="5-additional-component-alternatives">5. Additional Component Alternatives</h2>
 <p>Additional components were considered during the original design process for switching, sensing, and signal conditioning.</p>
 <h3 id="ad8210-current-sense-amplifier">AD8210 Current Sense Amplifier</h3>
-<p align="center">
-  <a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="Image-AD8210.png" data-desc-position="bottom"><img src="Image-AD8210.png" width="250" alt="AD8210 Current Sense Amplifier"></a>
-</p>
-
-<p align="center">
-  <em>Figure 9. AD8210 current sense amplifier.</em>
-</p>
-
+<p><a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../Image-AD8210.png" data-desc-position="bottom"><img alt="AD8210 Current Sense Amplifier" src="../Image-AD8210.png"></a></p>
+<p><em>Figure 9. AD8210 current sense amplifier.</em></p>
 <p>The AD8210 is a current sense amplifier that can be used to measure motor current through a current-sensing resistor.</p>
 <p>Motor current measurements can support overload detection, motor protection, and monitoring of actuator operating conditions.</p>
 <h3 id="tlv9002-operational-amplifier">TLV9002 Operational Amplifier</h3>
-<p align="center">
-  <a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="Image-TLV9002.png" data-desc-position="bottom"><img src="Image-TLV9002.png" width="250" alt="TLV9002 Operational Amplifier"></a>
-</p>
-
-<p align="center">
-  <em>Figure 10. TLV9002 operational amplifier.</em>
-</p>
-
+<p><a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../Image-TLV9002.png" data-desc-position="bottom"><img alt="TLV9002 Operational Amplifier" src="../Image-TLV9002.png"></a></p>
+<p><em>Figure 10. TLV9002 operational amplifier.</em></p>
 <p>The TLV9002 is a dual operational amplifier that can support analog signal conditioning and sensor interfacing.</p>
 <p>Signal conditioning can improve the usability of analog measurements before processing by the microcontroller.</p>
 <h3 id="bjt-switching-circuit">BJT Switching Circuit</h3>
-<p align="center">
-  <a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="Image-BJT-Switch.png" data-desc-position="bottom"><img src="Image-BJT-Switch.png" width="300" alt="BJT Switching Circuit"></a>
-</p>
-
-<p align="center">
-  <em>Figure 11. BJT switching circuit considered during component research.</em>
-</p>
-
+<p><a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../Image-BJT-Switch.png" data-desc-position="bottom"><img alt="BJT Switching Circuit" src="../Image-BJT-Switch.png"></a></p>
+<p><em>Figure 11. BJT switching circuit considered during component research.</em></p>
 <p>A bipolar junction transistor switching circuit can be used to control electrical loads through a microcontroller output.</p>
 <p>However, a single transistor switching circuit does not independently provide the bidirectional motor control required for opening and closing the gripper.</p>
 <p>An H-bridge provides a more suitable architecture for bidirectional DC motor operation.</p>
@@ -2461,7 +2395,7 @@ Feedback Capability
 <tr>
 <td style="text-align: left;">Original PCB Motor Driver</td>
 <td style="text-align: left;">L298HN</td>
-<td style="text-align: left;">PCB Design</td>
+<td style="text-align: left;">Not populated</td>
 <td style="text-align: left;">Originally intended motor control</td>
 </tr>
 <tr>
@@ -2562,7 +2496,7 @@ Feedback Capability
 <tr>
 <td style="text-align: left;">RA7</td>
 <td style="text-align: left;">32</td>
-<td style="text-align: left;">PWM Output</td>
+<td style="text-align: left;">PWM Output (GPIO)</td>
 <td style="text-align: left;">Output</td>
 </tr>
 <tr>
@@ -2664,7 +2598,7 @@ RA4 and RE2 are configured as sensor and encoder inputs. Their configuration pro
 <tr>
 <td style="text-align: left;">Logic Power Regulation</td>
 <td style="text-align: left;">LM7805</td>
-<td style="text-align: left;">Provides regulated logic voltage</td>
+<td style="text-align: left;">Intended to provide regulated logic voltage</td>
 </tr>
 <tr>
 <td style="text-align: left;">Subsystem Communication</td>
