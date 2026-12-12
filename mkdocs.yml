@@ -51,7 +51,7 @@ plugins:
   - rss
 
 extra_css:
-  - stylesheets/extra.css  
+  - stylesheets/extra.css
 
 extra_javascript:
  - javascripts/mathjax.js
