@@ -273,19 +273,3 @@ The final design also demonstrates the importance of adapting engineering decisi
 
 ---
 
-## Team Website
-
-<p align="center">
-  <a href="https://ras304-f26-team104.github.io/RAS304-F26-104/"
-     style="display: inline-block; background: #8C1D40; color: white; padding: 12px 25px; border-radius: 6px; text-decoration: none; font-weight: bold;">
-    View Team 104 Final Project Report
-  </a>
-</p>
-
----
-
-<p align="center">
-  <strong>Emmanuel Garcia | Team 104</strong><br>
-  RAS 304 – Fall 2026<br>
-  Arizona State University
-</p>
