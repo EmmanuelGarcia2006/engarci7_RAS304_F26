@@ -46,9 +46,9 @@ This design required several hardware and software modifications throughout the 
 
 ## Final Prototype
 
-![Final Gripper Actuation Prototype](images/final-prototype.png)
+![Final Gripper Actuation Prototype](static/final-prototype.png)
 
-*Figure 1. Final Gripper Actuation prototype, including the custom PCB, external motor driver, and DC gearmotor.*
+*Figure 1. Final Gripper Actuation prototype, including the custom PCB, external FAN8100N motor driver, and DC gearmotor.*
 
 ## Project Learning Outcomes
 
