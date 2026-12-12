@@ -1,35 +1,37 @@
-site_name: RAS 304 Emmanuel Data Sheet
-site_url: https://ras-embedded-systems.github.io/RAS304DataSheetTemplate/
-repo_url: https://github.com/ras-embedded-systems/RAS304DataSheetTemplate
+
+site_name: RAS 304 | Emmanuel Garcia
+site_url: https://emmanuelgarcia2006.github.io/engarci7_RAS304_F26/
+repo_url: https://github.com/EmmanuelGarcia2006/engarci7_RAS304_F26
 edit_uri: edit/main/docs/
+
 theme:
   name: material
   custom_dir: custom_theme/
+  
   palette:
-    primary: blue
-    accent: indigo
+    primary: custom
+    accent: amber
+
   font:
     text: Roboto
+
   logo: static/logo304.svg
   favicon: static/logo304.png
 
   features:
     - navigation.tabs
     - navigation.tabs.sticky
-    - toc.follow    
+    - toc.follow
     - navigation.top
     - navigation.path
     - navigation.indexes
     - navigation.prune
     - content.action.edit
     - navigation.footer
-#    - navigation.sections
-#    - navigation.expand
-#    - navigation.instant # doesn't work that well
 
 markdown_extensions:
-  - attr_list #add attributes using curly brackets to images, see https://squidfunk.github.io/mkdocs-material/reference/images/
-  - md_in_html # see https://squidfunk.github.io/mkdocs-material/reference/images/
+  - attr_list
+  - md_in_html
   - footnotes
   - pymdownx.arithmatex:
       generic: true
@@ -44,7 +46,7 @@ draft_docs: |
   **/*_unpublished.md
   **/*_draft.md
   **/*_draft**
-  
+
 plugins:
   - search
   - glightbox
@@ -54,17 +56,41 @@ extra_css:
   - stylesheets/extra.css
 
 extra_javascript:
- - javascripts/mathjax.js
- - https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js
-    
+  - javascripts/mathjax.js
+  - https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js
+
 not_in_nav: |
   static
-  
-copyright: "Copyright &copy; 2025 team-name-here"
+
+copyright: "Copyright &copy; 2026 Emmanuel Garcia | Arizona State University | Team 104"
 
 extra:
   generator: false
   social:
-    - icon: fontawesome/regular/file-code
-      link: /2025_fall
-      name: 2023 Site    
+    - icon: fontawesome/brands/github
+      link: https://github.com/EmmanuelGarcia2006/engarci7_RAS304_F26
+      name: Individual GitHub Repository
+
+    - icon: fontawesome/solid/users
+      link: https://ras304-f26-team104.github.io/RAS304-F26-104/
+      name: Team 104 Project Website
+
+nav:
+  - Welcome: index.md
+
+  - 01 Block Diagram:
+      - Block Diagram: 01-Block-Diagram/Block-Diagram.md
+
+  - 02 Component Selection:
+      - Component Selection: 02-Component-Selection/Component-Selection.md
+
+  - 03 BOM:
+      - Bill of Materials: 03-BOM/BOM.md
+
+  - 04 Schematic:
+      - Schematic Design: 04-Schematic/schematic.md
+      - PCB Design: 04-Schematic/pcb.md
+
+  - 05 Power Budget: 05-Power-Budget/
+
+  - Appendix: Appendix/
