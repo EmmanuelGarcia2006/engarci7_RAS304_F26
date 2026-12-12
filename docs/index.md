@@ -1,69 +1,65 @@
+
+# Welcome
+
+## RAS 304 – Individual Final Report
+
+**Name:** Emmanuel Garcia  
+**Course:** RAS 304 – Fall 2026  
+**University:** Arizona State University  
+**Team:** 104  
+**Subsystem:** Gripper Actuation Node  
+**Date:** December 11, 2026  
+
 ---
-title: Welcome
-tags:
-- tag1
-- tag2
----
-<center>
-<font size= "6">Emmanuel Datasheet</font><br>
-as part of<br>
-<font size= "8"> RAS304</font><br>
-for<br>
-<font size= "5"> Team 104 </font><br>
 
-08/28/2026
-</center>
+## Introduction
 
+Our team developed a robotic gripping system that integrates embedded hardware, software, motor control, force sensing, and communication between multiple microcontrollers. The purpose of the project is to control the gripping and releasing of objects while allowing the individual subsystems to communicate and operate together.
 
+Throughout the semester, our team applied embedded systems concepts such as microcontroller programming, PCB design, actuator control, electrical interfacing, power management, and serial communication.
 
+## My Contribution – Gripper Actuation
 
-<!-- Introduction Section -->
-<section id="introduction" class="content-section">
-  <h2>Introduction</h2>
+My primary responsibility was designing and developing the Gripper Actuation Node. This subsystem controls the DC gearmotor responsible for opening and closing the robotic gripper.
 
-  <p>
-    Our team is developing a robotic system that combines
-    embedded hardware, electronic components, and software
-    to perform controlled operations. The project applies
-    embedded systems concepts to integrate the microcontroller,
-    actuators, and supporting electronics into one functional
-    system.
-  </p>
+My individual responsibilities included:
 
-  <p>
-    Throughout this project, we are applying concepts such as
-    microcontroller programming, actuator control, electrical
-    interfacing, and power management. Our goal is to ensure
-    that the different subsystems communicate and operate
-    together reliably to accomplish the robot's intended tasks.
-  </p>
-</section>
+- Developing the subsystem block diagram.
+- Researching and selecting electronic components.
+- Designing the schematic and PCB using KiCad.
+- Soldering and assembling the PCB.
+- Programming the PIC18F57Q43 using MPLAB X IDE and MCC.
+- Implementing forward, reverse, and stop motor operations.
+- Implementing PWM-based motor control.
+- Developing UART communication with the team's Bus Master and User Interface Node.
+- Testing and troubleshooting the hardware and software.
 
+## Final Hardware Design
 
-<!-- My Contribution Section -->
-<section id="my-contribution" class="content-section">
-  <h2>My Contribution</h2>
-  <h3>Gripper Actuation</h3>
+The final prototype uses a PIC18F57Q43 Curiosity Nano microcontroller, a FAN8100N H-bridge motor driver, and an ES Motor 12 V DC gearmotor rated at 108 RPM.
 
-  <p>
-    My primary responsibility in this project is the gripper
-    actuation system. I focus on developing the control system
-    that allows the robotic gripper to open and close in
-    response to commands from the microcontroller.
-  </p>
+The original PCB was designed to use an L298HN H-bridge. However, due to component availability and delivery constraints, the FAN8100N was selected as a replacement. The replacement motor driver was implemented on an external breadboard and connected to the custom PCB.
 
-  <p>
-    My work involves understanding how the actuator interfaces
-    with the embedded system, including control signals,
-    electrical connections, and power requirements. I also
-    focus on implementing the control logic needed to operate
-    the gripper consistently.
-  </p>
+The microcontroller generates direction and PWM control signals to operate the motor. UART communication was also developed to transmit motor operation information to the team's Bus Master Node.
 
-  <p>
-    The objective of my contribution is to achieve reliable
-    gripping and releasing of objects while ensuring that
-    the actuation system integrates properly with the rest
-    of the team's robotic system.
-  </p>
-</section>
+This design required several hardware and software modifications throughout the semester to accommodate component availability, electrical connections, and system integration.
+
+## Final Prototype
+
+![Final Gripper Actuation Prototype](images/final-prototype.jpg)
+
+*Figure 1. Final Gripper Actuation prototype, including the custom PCB, external motor driver, and DC gearmotor.*
+
+## Project Learning Outcomes
+
+Throughout this project, I gained practical experience in embedded systems development, PCB manufacturing, soldering, motor control, microcontroller programming, and hardware troubleshooting.
+
+I also learned the importance of verifying component availability, reviewing datasheets, testing electrical connections, and establishing reliable communication between embedded systems before final integration.
+
+## Individual Datasheet
+
+This website documents the design process, component selection, schematic design, PCB development, power requirements, final hardware, and recommendations for future improvements.
+
+## Team Website
+
+[Team 104 Final Project Report](INSERT-TEAM-WEBSITE-URL)
