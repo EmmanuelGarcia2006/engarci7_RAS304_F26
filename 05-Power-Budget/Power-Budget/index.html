@@ -28,7 +28,7 @@
 
     
       
-        <title>Board 2: Grip Actuation Node Power Budget - RAS 304 | Emmanuel Garcia</title>
+        <title>Power Budget - RAS 304 | Emmanuel Garcia</title>
       
     
     
@@ -91,7 +91,7 @@
     <div data-md-component="skip">
       
         
-        <a href="#board-2-grip-actuation-node-power-budget" class="md-skip">
+        <a href="#power-budget" class="md-skip">
           Skip to content
         </a>
       
@@ -126,7 +126,7 @@
         <div class="md-header__topic" data-md-component="header-topic">
           <span class="md-ellipsis">
             
-              Board 2: Grip Actuation Node Power Budget
+              Power Budget
             
           </span>
         </div>
@@ -724,10 +724,10 @@
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
       
         <li class="md-nav__item">
-  <a href="#system-overview" class="md-nav__link">
+  <a href="#1-introduction" class="md-nav__link">
     <span class="md-ellipsis">
       
-        System Overview
+        1. Introduction
       
     </span>
   </a>
@@ -735,22 +735,33 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#verified-power-budget-sheet" class="md-nav__link">
+  <a href="#2-power-distribution" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Verified Power Budget Sheet
+        2. Power Distribution
       
     </span>
   </a>
   
-    <nav class="md-nav" aria-label="Verified Power Budget Sheet">
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#3-original-power-budget-analysis" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3. Original Power Budget Analysis
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="3. Original Power Budget Analysis">
       <ul class="md-nav__list">
         
           <li class="md-nav__item">
-  <a href="#page-1-component-demands-and-rail-assignments" class="md-nav__link">
+  <a href="#power-budget-documentation-1" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Page 1: Component Demands and Rail Assignments
+        Power Budget Documentation 1
       
     </span>
   </a>
@@ -758,10 +769,10 @@
 </li>
         
           <li class="md-nav__item">
-  <a href="#page-2-external-supplies-and-battery-lifespan-calculation" class="md-nav__link">
+  <a href="#power-budget-documentation-2" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Page 2: External Supplies and Battery Lifespan Calculation
+        Power Budget Documentation 2
       
     </span>
   </a>
@@ -774,10 +785,199 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#summary-performance-metrics" class="md-nav__link">
+  <a href="#4-final-hardware-power-requirements" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Summary Performance Metrics
+        4. Final Hardware Power Requirements
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#5-electrical-power-calculations" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        5. Electrical Power Calculations
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="5. Electrical Power Calculations">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#example-12-v-motor-power-calculation" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Example 12 V Motor Power Calculation
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#example-5-v-logic-power-calculation" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Example 5 V Logic Power Calculation
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#6-estimated-power-budget" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        6. Estimated Power Budget
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="6. Estimated Power Budget">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#total-estimated-supply-current" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Total Estimated Supply Current
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#total-estimated-input-power" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Total Estimated Input Power
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#7-voltage-regulator-analysis" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        7. Voltage Regulator Analysis
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="7. Voltage Regulator Analysis">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#regulator-efficiency" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Regulator Efficiency
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#8-motor-power-requirements" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        8. Motor Power Requirements
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="8. Motor Power Requirements">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#pwm-motor-control" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        PWM Motor Control
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#9-fuse-and-electrical-protection" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        9. Fuse and Electrical Protection
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#10-hardware-testing" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        10. Hardware Testing
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#11-future-power-system-improvements" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        11. Future Power System Improvements
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#12-downloadable-power-budget-documentation" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        12. Downloadable Power Budget Documentation
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#conclusion" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Conclusion
       
     </span>
   </a>
@@ -817,33 +1017,454 @@
   
 
 
-<h1 id="board-2-grip-actuation-node-power-budget">Board 2: Grip Actuation Node Power Budget</h1>
-<h2 id="system-overview">System Overview</h2>
-<p>This power budget tracks the electrical load characteristics of <strong>Board 2 (Grip Actuation Node)</strong> to verify that all electrical components operate safely within standard thermal and current design constraints. The primary mechanical load on this node is a high-torque lead-screw mechanism driven by a brushed DC gearmotor. </p>
-<p>To maintain high noise immunity across sensitive data lines, the node isolates electrical power into two distinct voltage tracks:
-* <strong>12V High-Power Actuator Rail:</strong> Supplies the heavy electromechanical current required to maintain physical holding torque on the gripper jaws under stall load.
-* <strong>5V Regulated Logic Rail:</strong> Steps down power through an STMicroelectronics LM7805 linear regulator to provide an entirely quiet, ripple-free voltage supply protecting high-precision instrumentation circuits and low-side analog current-amplification paths.</p>
-<p>A safety calculation overhead of <strong>+25%</strong> is added to all baseline subtotal calculations to provide maximum headroom protection against inrush current transients and inductive motor switching kicks.</p>
+<h1 id="power-budget">Power Budget</h1>
+<div style="background: linear-gradient(135deg, #8C1D40, #59112A); padding: 25px; border-radius: 10px; border-bottom: 5px solid #FFC627; color: white;">
+
+<h1 style="color: white; margin: 0;">
+Power Budget &amp; Distribution
+</h1>
+
+<p style="color: #FFC627; font-size: 18px;">
+Gripper Actuation Node | Electrical Power Analysis
+</p>
+
+<p style="margin-bottom: 0;">
+Emmanuel Garcia | Team 104 | RAS 304 – Fall 2026
+</p>
+
+</div>
+
+<h2 id="1-introduction">1. Introduction</h2>
+<p>The purpose of the power budget is to determine the electrical power requirements of the Gripper Actuation Node and evaluate the power distribution system.</p>
+<p>The system was designed to use a 12 V DC power supply for motor actuation and a regulated 5 V supply for the control circuitry.</p>
+<p>The power budget considers the operating voltage, current consumption, voltage regulation, power dissipation, and electrical protection requirements of the subsystem.</p>
 <hr>
-<h2 id="verified-power-budget-sheet">Verified Power Budget Sheet</h2>
-<p>The full system power parameters, safety margins, external battery source tolerances, and worst-case continuous discharge lifespan metrics are fully mapped and verified below:</p>
-<h3 id="page-1-component-demands-and-rail-assignments">Page 1: Component Demands and Rail Assignments</h3>
-<p><a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../Image1.png" data-desc-position="bottom"><img alt="Power Budget Page 1" src="../Image1.png"></a></p>
-<h3 id="page-2-external-supplies-and-battery-lifespan-calculation">Page 2: External Supplies and Battery Lifespan Calculation</h3>
-<p><a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../Image2.png" data-desc-position="bottom"><img alt="Power Budget Page 2" src="../Image2.png"></a></p>
+<h2 id="2-power-distribution">2. Power Distribution</h2>
+<p>The Gripper Actuation Node uses two primary voltage levels.</p>
+<table>
+<thead>
+<tr>
+<th style="text-align: left;">Voltage</th>
+<th style="text-align: left;">Purpose</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;">12 V DC</td>
+<td style="text-align: left;">Main power input and motor power</td>
+</tr>
+<tr>
+<td style="text-align: left;">5 V DC</td>
+<td style="text-align: left;">Regulated control circuitry</td>
+</tr>
+<tr>
+<td style="text-align: left;">GND</td>
+<td style="text-align: left;">Common electrical reference</td>
+</tr>
+</tbody>
+</table>
+<p>The 12 V supply provides power to the motor driver circuit, while the voltage regulator is intended to provide a stable 5 V supply for the control circuitry.</p>
+<p>A common ground reference is required between the microcontroller, motor driver, power supply, and communication interfaces.</p>
 <hr>
-<h2 id="summary-performance-metrics">Summary Performance Metrics</h2>
+<h2 id="3-original-power-budget-analysis">3. Original Power Budget Analysis</h2>
+<p>The following documentation was developed during the initial electrical design of the Gripper Actuation Node.</p>
+<h3 id="power-budget-documentation-1">Power Budget Documentation 1</h3>
+<p><a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../Image1.png" data-desc-position="bottom"><img alt="Power Budget Documentation 1" src="../Image1.png"></a></p>
+<p><em>Figure 1. Original power budget documentation.</em></p>
+<h3 id="power-budget-documentation-2">Power Budget Documentation 2</h3>
+<p><a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../Image2.png" data-desc-position="bottom"><img alt="Power Budget Documentation 2" src="../Image2.png"></a></p>
+<p><em>Figure 2. Additional power budget documentation.</em></p>
+<p>These documents represent the original design analysis. Changes made during hardware development may affect the final power consumption of the system.</p>
+<hr>
+<h2 id="4-final-hardware-power-requirements">4. Final Hardware Power Requirements</h2>
+<table>
+<thead>
+<tr>
+<th style="text-align: left;">Component</th>
+<th style="text-align: left;">Voltage Requirement</th>
+<th style="text-align: left;">Function</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;">Main Power Supply</td>
+<td style="text-align: left;">12 V DC</td>
+<td style="text-align: left;">System power input</td>
+</tr>
+<tr>
+<td style="text-align: left;">PIC18F57Q43 Curiosity Nano</td>
+<td style="text-align: left;">5 V design target</td>
+<td style="text-align: left;">Microcontroller and control signals</td>
+</tr>
+<tr>
+<td style="text-align: left;">LM7805</td>
+<td style="text-align: left;">12 V input / 5 V output</td>
+<td style="text-align: left;">Linear voltage regulation</td>
+</tr>
+<tr>
+<td style="text-align: left;">FAN8100N</td>
+<td style="text-align: left;">Per datasheet operating limits</td>
+<td style="text-align: left;">Motor driver</td>
+</tr>
+<tr>
+<td style="text-align: left;">ES Motor 25SG-370CA-78-EN</td>
+<td style="text-align: left;">12 V DC rated</td>
+<td style="text-align: left;">Gripper actuation</td>
+</tr>
+<tr>
+<td style="text-align: left;">Motor Encoder</td>
+<td style="text-align: left;">Per encoder specifications</td>
+<td style="text-align: left;">Motor feedback</td>
+</tr>
+<tr>
+<td style="text-align: left;">Status LEDs</td>
+<td style="text-align: left;">Regulated logic supply</td>
+<td style="text-align: left;">Visual indicators</td>
+</tr>
+<tr>
+<td style="text-align: left;">Fuse</td>
+<td style="text-align: left;">Main supply circuit</td>
+<td style="text-align: left;">Overcurrent protection</td>
+</tr>
+</tbody>
+</table>
+<p>The original PCB was designed using the L298HN motor driver. However, due to component availability, the FAN8100N was selected as a replacement and implemented externally on a breadboard.</p>
+<p>The replacement motor driver may have different current consumption, voltage drop, and power dissipation characteristics compared to the original component.</p>
+<hr>
+<h2 id="5-electrical-power-calculations">5. Electrical Power Calculations</h2>
+<p>Electrical power is calculated using the following equation:</p>
+<div class="arithmatex">\[
+P = VI
+\]</div>
+<p>Where:</p>
 <ul>
-<li><strong>Total Peak System Request (with 25% margin applied):</strong> 2.8275 A</li>
-<li><strong>External Battery Supply Max Continuous Output:</strong> 5.00 A</li>
-<li><strong>Remaining Supply Safe Capacity Margin:</strong> +2.1725 A (System Power Verification: <strong>PASSED</strong>)</li>
-<li><strong>Absolute Worst-Case Lifespan Boundary Condition:</strong> 0.972 Hours (58.3 Minutes under non-stop continuous mechanical motor stall)</li>
+<li>P = Electrical power in watts (W)</li>
+<li>V = Voltage in volts (V)</li>
+<li>I = Current in amperes (A)</li>
 </ul>
-<p><em>Note: In normal standard operations, the gripper claw only draws peak current for short 2-3 second intervals during active cargo clamping routines. Under typical laboratory cycling conditions, the operational runtime will safely exceed 15+ continuous hours.</em></p>
-<div class="arithmatex">\[\text{Worst-Case Lifespan Hours} = \frac{\text{Battery Nominal Capacity}}{\text{Total Continuous Draw}} = \frac{2200\text{ mAh}}{2262\text{ mA}} = \mathbf{0.972\text{ Hours (58.3 Minutes)}}\]</div>
+<h3 id="example-12-v-motor-power-calculation">Example 12 V Motor Power Calculation</h3>
+<p>Assuming a motor operating current of 0.5 A:</p>
+<div class="arithmatex">\[
+P = (12)(0.5)
+\]</div>
+<div class="arithmatex">\[
+P = 6.0\ W
+\]</div>
+<h3 id="example-5-v-logic-power-calculation">Example 5 V Logic Power Calculation</h3>
+<p>Assuming a logic circuit current of 0.1 A:</p>
+<div class="arithmatex">\[
+P = (5)(0.1)
+\]</div>
+<div class="arithmatex">\[
+P = 0.5\ W
+\]</div>
+<p>These calculations demonstrate how electrical power is determined. The current values are illustrative assumptions and are not measured hardware results.</p>
+<hr>
+<h2 id="6-estimated-power-budget">6. Estimated Power Budget</h2>
+<p>The following table provides an example power budget using assumed operating currents.</p>
+<table>
+<thead>
+<tr>
+<th style="text-align: left;">Electrical Load</th>
+<th style="text-align: right;">Voltage</th>
+<th style="text-align: right;">Assumed Current</th>
+<th style="text-align: right;">Calculated Power</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;">Motor Supply Branch</td>
+<td style="text-align: right;">12 V</td>
+<td style="text-align: right;">500 mA</td>
+<td style="text-align: right;">6.00 W</td>
+</tr>
+<tr>
+<td style="text-align: left;">Regulated Logic Load</td>
+<td style="text-align: right;">5 V</td>
+<td style="text-align: right;">100 mA</td>
+<td style="text-align: right;">0.50 W</td>
+</tr>
+<tr>
+<td style="text-align: left;">Linear Regulator Loss</td>
+<td style="text-align: right;">7 V drop</td>
+<td style="text-align: right;">100 mA</td>
+<td style="text-align: right;">0.70 W</td>
+</tr>
+<tr>
+<td style="text-align: left;">Total Estimated Input Power</td>
+<td style="text-align: right;">12 V</td>
+<td style="text-align: right;">600 mA</td>
+<td style="text-align: right;">7.20 W</td>
+</tr>
+</tbody>
+</table>
+<h3 id="total-estimated-supply-current">Total Estimated Supply Current</h3>
+<div class="arithmatex">\[
+I_{total} = 0.5 + 0.1
+\]</div>
+<div class="arithmatex">\[
+I_{total} = 0.6\ A
+\]</div>
+<h3 id="total-estimated-input-power">Total Estimated Input Power</h3>
+<div class="arithmatex">\[
+P_{total} = (12)(0.6)
+\]</div>
+<div class="arithmatex">\[
+P_{total} = 7.2\ W
+\]</div>
+<div style="border-left: 5px solid #FFC627; background: rgba(255,198,39,0.08); padding: 18px; border-radius: 5px; margin: 20px 0;">
+
+<strong>Engineering Note</strong>
+
+<p>
+The values in this example are estimates used to demonstrate the power budget calculation process. They exclude additional driver consumption and regulator quiescent current. Actual operating current, startup current, and stall current must be verified through component specifications and hardware measurements.
+</p>
+
+</div>
+
+<hr>
+<h2 id="7-voltage-regulator-analysis">7. Voltage Regulator Analysis</h2>
+<p>The LM7805 linear voltage regulator was selected in the electrical design to convert the 12 V input supply into a regulated 5 V output.</p>
+<table>
+<thead>
+<tr>
+<th style="text-align: left;">Parameter</th>
+<th style="text-align: left;">Value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;">Input Voltage</td>
+<td style="text-align: left;">12 V DC</td>
+</tr>
+<tr>
+<td style="text-align: left;">Output Voltage</td>
+<td style="text-align: left;">5 V DC</td>
+</tr>
+<tr>
+<td style="text-align: left;">Voltage Difference</td>
+<td style="text-align: left;">7 V</td>
+</tr>
+<tr>
+<td style="text-align: left;">Regulator Type</td>
+<td style="text-align: left;">Linear</td>
+</tr>
+</tbody>
+</table>
+<p>The power dissipated by a linear voltage regulator can be approximated using:</p>
+<div class="arithmatex">\[
+P_{loss} = (V_{in} - V_{out})I
+\]</div>
+<p>Using an assumed output current of 100 mA:</p>
+<div class="arithmatex">\[
+P_{loss} = (12-5)(0.1)
+\]</div>
+<div class="arithmatex">\[
+P_{loss} = 0.7\ W
+\]</div>
+<h3 id="regulator-efficiency">Regulator Efficiency</h3>
+<p>The approximate theoretical efficiency of the linear voltage regulator is:</p>
+<div class="arithmatex">\[
+\eta = \frac{V_{out}}{V_{in}}\times100
+\]</div>
+<div class="arithmatex">\[
+\eta = \frac{5}{12}\times100
+\]</div>
+<div class="arithmatex">\[
+\eta = 41.67\%
+\]</div>
+<p>The remaining input power is primarily dissipated as heat.</p>
+<p>A future hardware revision could implement a switching voltage regulator to improve power efficiency and reduce heat generation.</p>
+<hr>
+<h2 id="8-motor-power-requirements">8. Motor Power Requirements</h2>
+<p>The final motor selected for the Gripper Actuation Node was the ES Motor 25SG-370CA-78-EN DC gearmotor.</p>
+<table>
+<thead>
+<tr>
+<th style="text-align: left;">Motor Specification</th>
+<th style="text-align: left;">Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;">Manufacturer</td>
+<td style="text-align: left;">ES Motor</td>
+</tr>
+<tr>
+<td style="text-align: left;">Model</td>
+<td style="text-align: left;">25SG-370CA-78-EN</td>
+</tr>
+<tr>
+<td style="text-align: left;">Rated Voltage</td>
+<td style="text-align: left;">12 V DC</td>
+</tr>
+<tr>
+<td style="text-align: left;">Rated Speed</td>
+<td style="text-align: left;">108 RPM</td>
+</tr>
+<tr>
+<td style="text-align: left;">Motor Type</td>
+<td style="text-align: left;">DC Gearmotor</td>
+</tr>
+<tr>
+<td style="text-align: left;">Feedback</td>
+<td style="text-align: left;">Integrated Encoder</td>
+</tr>
+<tr>
+<td style="text-align: left;">Motor Driver</td>
+<td style="text-align: left;">FAN8100N</td>
+</tr>
+</tbody>
+</table>
+<p>Motor current consumption depends on the mechanical load, motor speed, operating conditions, and commanded duty cycle.</p>
+<p>The motor may require additional current during startup or when experiencing increased mechanical resistance.</p>
+<h3 id="pwm-motor-control">PWM Motor Control</h3>
+<p>Pulse Width Modulation was implemented in the microcontroller firmware to control motor actuation.</p>
+<table>
+<thead>
+<tr>
+<th style="text-align: left;">PWM Duty Cycle</th>
+<th style="text-align: left;">Intended Motor Command</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;">0%</td>
+<td style="text-align: left;">No commanded drive</td>
+</tr>
+<tr>
+<td style="text-align: left;">10%</td>
+<td style="text-align: left;">Low duty cycle</td>
+</tr>
+<tr>
+<td style="text-align: left;">50%</td>
+<td style="text-align: left;">Intermediate duty cycle</td>
+</tr>
+<tr>
+<td style="text-align: left;">100%</td>
+<td style="text-align: left;">Full duty cycle</td>
+</tr>
+</tbody>
+</table>
+<p>PWM adjusts the effective motor drive. Actual motor speed and current depend on the motor characteristics and mechanical load.</p>
+<hr>
+<h2 id="9-fuse-and-electrical-protection">9. Fuse and Electrical Protection</h2>
+<p>The fuse was included in the main power input design to provide protection against excessive current.</p>
+<p>The fuse rating should be selected based on:</p>
 <ul>
-<li>The complete verified spreadsheet calculation document is accessible as a PDF download <a href="../Power-Budget_in.pdf">here</a>.</li>
+<li>Normal operating current.</li>
+<li>Motor startup current.</li>
+<li>Motor stall current.</li>
+<li>Motor driver current limitations.</li>
+<li>PCB trace current capacity.</li>
+<li>Connector and wire current ratings.</li>
+<li>Power supply capacity.</li>
 </ul>
+<p>The selected fuse must support normal system operation while providing appropriate protection against electrical faults.</p>
+<p>The final fuse rating must be verified against the actual installed component and measured operating conditions.</p>
+<hr>
+<h2 id="10-hardware-testing">10. Hardware Testing</h2>
+<p>During hardware development, electrical troubleshooting focused on the following areas:</p>
+<table>
+<thead>
+<tr>
+<th style="text-align: left;">Test</th>
+<th style="text-align: left;">Purpose</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;">12 V Supply</td>
+<td style="text-align: left;">Verify motor power availability</td>
+</tr>
+<tr>
+<td style="text-align: left;">5 V Supply</td>
+<td style="text-align: left;">Verify regulated logic voltage</td>
+</tr>
+<tr>
+<td style="text-align: left;">Ground Continuity</td>
+<td style="text-align: left;">Verify common ground connections</td>
+</tr>
+<tr>
+<td style="text-align: left;">PWM Signal</td>
+<td style="text-align: left;">Evaluate motor control output</td>
+</tr>
+<tr>
+<td style="text-align: left;">Motor Direction Signals</td>
+<td style="text-align: left;">Evaluate forward and reverse commands</td>
+</tr>
+<tr>
+<td style="text-align: left;">Motor Driver Output</td>
+<td style="text-align: left;">Evaluate motor actuation</td>
+</tr>
+<tr>
+<td style="text-align: left;">UART Signals</td>
+<td style="text-align: left;">Investigate communication between team nodes</td>
+</tr>
+</tbody>
+</table>
+<p>The hardware development process demonstrated the importance of stable power distribution and reliable electrical connections between the custom PCB and external motor driver.</p>
+<p>Actual current measurements and thermal performance should be recorded separately when available.</p>
+<hr>
+<h2 id="11-future-power-system-improvements">11. Future Power System Improvements</h2>
+<p>Future hardware revisions could improve the electrical efficiency, protection, and reliability of the Gripper Actuation Node.</p>
+<p>Recommended improvements include:</p>
+<ul>
+<li>Replace the linear voltage regulator with an efficient buck converter.</li>
+<li>Integrate the selected motor driver directly onto the PCB.</li>
+<li>Measure motor operating and startup current.</li>
+<li>Verify motor stall current against driver limitations.</li>
+<li>Implement motor current sensing.</li>
+<li>Implement motor overload protection.</li>
+<li>Improve power supply decoupling.</li>
+<li>Verify the fuse rating.</li>
+<li>Improve PCB power trace routing.</li>
+<li>Reduce unnecessary external jumper wires.</li>
+</ul>
+<p>These improvements would help create a more efficient and reliable electrical system.</p>
+<hr>
+<h2 id="12-downloadable-power-budget-documentation">12. Downloadable Power Budget Documentation</h2>
+<div style="border: 1px solid #999; border-top: 5px solid #8C1D40; border-radius: 8px; padding: 20px; margin: 20px 0;">
+
+<h3>Power Budget Resources</h3>
+
+<p>
+The following files contain the original power budget documentation developed for the Gripper Actuation Node.
+</p>
+
+</div>
+
+<table>
+<thead>
+<tr>
+<th style="text-align: left;">Resource</th>
+<th style="text-align: left;">File Type</th>
+<th style="text-align: left;">Download</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;">Original Power Budget Calculations</td>
+<td style="text-align: left;">PDF</td>
+<td style="text-align: left;"><a href="../Power-Budget_in.pdf">Download PDF</a></td>
+</tr>
+<tr>
+<td style="text-align: left;">Power Budget Documentation 1</td>
+<td style="text-align: left;">PNG</td>
+<td style="text-align: left;"><a href="../Image1.png">View Image</a></td>
+</tr>
+<tr>
+<td style="text-align: left;">Power Budget Documentation 2</td>
+<td style="text-align: left;">PNG</td>
+<td style="text-align: left;"><a href="../Image2.png">View Image</a></td>
+</tr>
+</tbody>
+</table>
+<hr>
+<h2 id="conclusion">Conclusion</h2>
+<p>The power budget analysis helped establish the electrical requirements of the Gripper Actuation Node and provided a foundation for evaluating power distribution, motor operation, voltage regulation, and electrical protection.</p>
+<p>Through this project, I improved my understanding of electrical power calculations, voltage regulation, motor control, and the importance of selecting components that meet system power requirements.</p>
+<p>Future hardware improvements should focus on reducing power losses, verifying current consumption, and improving motor protection and overall electrical reliability.</p>
 
 
 
