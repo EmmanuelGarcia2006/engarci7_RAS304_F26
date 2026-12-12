@@ -48,13 +48,9 @@ The following criteria were considered during component selection:
 
 ### PIC18F57Q43 Curiosity Nano
 
-<p align="center">
-  <img src="pic18f57q43.png" width="450" alt="PIC18F57Q43 Curiosity Nano">
-</p>
+![PIC18F57Q43 Curiosity Nano](pic18f57q43.png)
 
-<p align="center">
-  <em>Figure 1. PIC18F57Q43 Curiosity Nano development board.</em>
-</p>
+*Figure 1. PIC18F57Q43 Curiosity Nano development board.*
 
 The PIC18F57Q43 Curiosity Nano was selected as the primary controller for the Gripper Actuation Node.
 
@@ -83,7 +79,7 @@ The Curiosity Nano development board also simplifies programming and debugging t
 The microcontroller is responsible for:
 
 - Generating motor direction signals.
-- Generating PWM control signals through the configured GPIO.
+- Generating software-controlled PWM signals.
 - Implementing forward, reverse, and stop operations.
 - Controlling motor operation timing.
 - Transmitting motor operation information through UART.
@@ -116,13 +112,9 @@ The module provides a convenient motor control solution. However, the project la
 
 ### PCB Selection – L298HN
 
-<p align="center">
-  <img src="l298hn.png" width="300" alt="L298HN Motor Driver">
-</p>
+![L298HN Motor Driver](l298hn.png)
 
-<p align="center">
-  <em>Figure 2. L298HN motor driver selected during PCB development.</em>
-</p>
+*Figure 2. L298HN motor driver selected during PCB development.*
 
 The L298HN was selected during the PCB design stage because it provides H-bridge motor control capabilities and supports bidirectional DC motor operation.
 
@@ -132,13 +124,9 @@ However, the L298HN was not available within the required project timeline, prev
 
 ### Final Selection – FAN8100N
 
-<p align="center">
-  <img src="fan8100n.png" width="300" alt="FAN8100N Motor Driver">
-</p>
+![FAN8100N Motor Driver](fan8100n.png)
 
-<p align="center">
-  <em>Figure 3. FAN8100N motor driver used in the final prototype.</em>
-</p>
+*Figure 3. FAN8100N motor driver used in the final prototype.*
 
 <div style="border-left: 5px solid #FFC627; background: rgba(255,198,39,0.08); padding: 18px; border-radius: 5px; margin: 20px 0;">
 
@@ -177,25 +165,17 @@ The selected motor needed to provide controlled mechanical movement, bidirection
 
 ### Alternative 1 – Hobby 130 DC Motor
 
-<p align="center">
-  <img src="Image-Hobby130.png" width="250" alt="Hobby 130 DC Motor">
-</p>
+![Hobby 130 DC Motor](Image-Hobby130.png)
 
-<p align="center">
-  <em>Figure 4. Hobby 130 DC motor.</em>
-</p>
+*Figure 4. Hobby 130 DC motor.*
 
 The Hobby 130 DC motor provides a compact and inexpensive actuation solution. However, a basic motor without additional gearing may not provide the controlled speed and torque required for gripping applications.
 
 ### Alternative 2 – NEMA 17 Stepper Motor
 
-<p align="center">
-  <img src="Image-NEMA17.png" width="250" alt="NEMA 17 Stepper Motor">
-</p>
+![NEMA 17 Stepper Motor](Image-NEMA17.png)
 
-<p align="center">
-  <em>Figure 5. NEMA 17 stepper motor.</em>
-</p>
+*Figure 5. NEMA 17 stepper motor.*
 
 The NEMA 17 stepper motor provides controlled incremental movement and positioning capabilities.
 
@@ -203,13 +183,9 @@ However, it requires a different motor driver and control method compared with a
 
 ### Alternative 3 – Pololu 25D Gearmotor
 
-<p align="center">
-  <img src="Image-Pololu25D.png" width="300" alt="Pololu 25D Gearmotor">
-</p>
+![Pololu 25D Gearmotor](Image-Pololu25D.png)
 
-<p align="center">
-  <em>Figure 6. Pololu 25D DC gearmotor.</em>
-</p>
+*Figure 6. Pololu 25D DC gearmotor.*
 
 The Pololu 25D gearmotor was considered because its geared output provides reduced rotational speed and increased output torque compared with an ungeared motor.
 
@@ -217,13 +193,9 @@ It was selected during the initial design stage before the final actuator was ch
 
 ### Final Selection – ES Motor 25SG-370CA-78-EN
 
-<p align="center">
-  <img src="dc-gearmotor.png" width="350" alt="ES Motor DC Gearmotor">
-</p>
+![ES Motor DC Gearmotor](dc-gearmotor.png)
 
-<p align="center">
-  <em>Figure 7. Final ES Motor DC gearmotor with integrated encoder.</em>
-</p>
+*Figure 7. Final ES Motor DC gearmotor with integrated encoder.*
 
 <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(120px, 1fr)); gap: 12px; margin: 20px 0;">
 
@@ -266,7 +238,7 @@ Feedback Capability
 
 | Component | Advantages | Limitations | Selection Status |
 | :--- | :--- | :--- | :--- |
-| Hobby 130 | Compact and inexpensive | Requires additional gearing for controlled actuation | Alternative |
+| Hobby 130 | Compact and inexpensive | Requires additional gearing | Alternative |
 | NEMA 17 | Incremental position control | Requires a stepper motor driver | Alternative |
 | Pololu 25D | Geared mechanical output | Requires compatible motor driver and power supply | Original Selection |
 | ES Motor Gearmotor | Geared output and integrated encoder | Requires motor driver and suitable power supply | Final Selection |
@@ -285,13 +257,9 @@ The integrated encoder provides the capability for future speed and position fee
 
 ### LM7805 Linear Voltage Regulator
 
-<p align="center">
-  <img src="lm7805.png" width="250" alt="LM7805 Voltage Regulator">
-</p>
+![LM7805 Voltage Regulator](lm7805.png)
 
-<p align="center">
-  <em>Figure 8. LM7805 linear voltage regulator.</em>
-</p>
+*Figure 8. LM7805 linear voltage regulator.*
 
 The LM7805 was selected in the hardware design to provide a regulated 5 V supply for compatible logic circuitry.
 
@@ -324,13 +292,9 @@ Additional components were considered during the original design process for swi
 
 ### AD8210 Current Sense Amplifier
 
-<p align="center">
-  <img src="Image-AD8210.png" width="250" alt="AD8210 Current Sense Amplifier">
-</p>
+![AD8210 Current Sense Amplifier](Image-AD8210.png)
 
-<p align="center">
-  <em>Figure 9. AD8210 current sense amplifier.</em>
-</p>
+*Figure 9. AD8210 current sense amplifier.*
 
 The AD8210 is a current sense amplifier that can be used to measure motor current through a current-sensing resistor.
 
@@ -338,13 +302,9 @@ Motor current measurements can support overload detection, motor protection, and
 
 ### TLV9002 Operational Amplifier
 
-<p align="center">
-  <img src="Image-TLV9002.png" width="250" alt="TLV9002 Operational Amplifier">
-</p>
+![TLV9002 Operational Amplifier](Image-TLV9002.png)
 
-<p align="center">
-  <em>Figure 10. TLV9002 operational amplifier.</em>
-</p>
+*Figure 10. TLV9002 operational amplifier.*
 
 The TLV9002 is a dual operational amplifier that can support analog signal conditioning and sensor interfacing.
 
@@ -352,13 +312,9 @@ Signal conditioning can improve the usability of analog measurements before proc
 
 ### BJT Switching Circuit
 
-<p align="center">
-  <img src="Image-BJT-Switch.png" width="300" alt="BJT Switching Circuit">
-</p>
+![BJT Switching Circuit](Image-BJT-Switch.png)
 
-<p align="center">
-  <em>Figure 11. BJT switching circuit considered during component research.</em>
-</p>
+*Figure 11. BJT switching circuit considered during component research.*
 
 A bipolar junction transistor switching circuit can be used to control electrical loads through a microcontroller output.
 
@@ -397,7 +353,7 @@ The complete component values, quantities, footprints, and part numbers are docu
 | Component | Part Number | Implementation | Purpose |
 | :--- | :--- | :--- | :--- |
 | Microcontroller | PIC18F57Q43 Curiosity Nano | Custom PCB | Main subsystem controller |
-| Original PCB Motor Driver | L298HN | PCB Design | Originally intended motor control |
+| Original PCB Motor Driver | L298HN | Not populated | Originally intended motor control |
 | Final Motor Driver | FAN8100N | External Breadboard | Bidirectional motor control |
 | DC Gearmotor | 25SG-370CA-78-EN | External Actuator | Mechanical actuation |
 | Voltage Regulator | LM7805 | PCB Design | Logic voltage regulation |
@@ -446,7 +402,7 @@ The Pin Configuration Table identifies the direction, assigned function, and con
 | RE2 | 29 | Encoder Input | Input |
 | RA5 | 26 | DIR_2 | Output |
 | RA6 | 33 | DIR_1 | Output |
-| RA7 | 32 | PWM Output | Output |
+| RA7 | 32 | PWM Output (GPIO) | Output |
 | RD3 | 45 | UART2 RX | Input |
 | RD2 | 44 | UART2 TX | Output |
 
@@ -502,7 +458,7 @@ Each major component was selected to support the functional requirements of the 
 | Bidirectional Movement | FAN8100N | Supports forward and reverse motor operation |
 | Adjustable Motor Operation | PWM Control | Adjusts commanded motor duty cycle |
 | Mechanical Actuation | ES Motor Gearmotor | Provides geared mechanical movement |
-| Logic Power Regulation | LM7805 | Provides regulated logic voltage |
+| Logic Power Regulation | LM7805 | Intended to provide regulated logic voltage |
 | Subsystem Communication | UART2 | Supports motor status transmission |
 | Input Power Protection | Fuse | Provides overcurrent protection when properly rated |
 | Hardware Debugging | LEDs and Test Points | Supports electrical troubleshooting |
@@ -556,6 +512,4 @@ The component selection process provided practical experience in evaluating elec
 The final Gripper Actuation Node uses a PIC18F57Q43 microcontroller, FAN8100N motor driver, and ES Motor DC gearmotor to support embedded motor control and mechanical actuation.
 
 The transition from the originally proposed components to the final prototype demonstrates the importance of component availability, electrical compatibility, troubleshooting, and iterative engineering development.
-
-
 
