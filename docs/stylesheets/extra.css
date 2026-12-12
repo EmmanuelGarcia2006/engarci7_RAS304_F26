@@ -1,12 +1,35 @@
-article{
-    a {
-        font-style:italic;
-        }
+
+/* ASU Website Theme */
+
+:root {
+    --md-primary-fg-color: #8C1D40;
+    --md-primary-fg-color--light: #A62B50;
+    --md-primary-fg-color--dark: #59112A;
+    --md-accent-fg-color: #FFC627;
 }
 
-blockquote{
-    background: #ffc;
-    p,li{
-        color: var(--md-typeset-color);
-    }
+/* Header and navigation bar */
+.md-header,
+.md-tabs {
+    background-color: #8C1D40 !important;
+}
+
+/* Navigation hover color */
+.md-tabs__link:hover {
+    color: #FFC627 !important;
+}
+
+/* Active navigation tab */
+.md-tabs__link--active {
+    color: #FFC627 !important;
+}
+
+/* Website links */
+.md-typeset a {
+    color: #8C1D40;
+}
+
+/* Search bar */
+.md-search__form {
+    background-color: #59112A;
 }
