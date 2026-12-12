@@ -46,7 +46,7 @@ This design required several hardware and software modifications throughout the 
 
 ## Final Prototype
 
-![Final Gripper Actuation Prototype](images/final-prototype.jpg)
+![Final Gripper Actuation Prototype](images/final-prototype.png)
 
 *Figure 1. Final Gripper Actuation prototype, including the custom PCB, external motor driver, and DC gearmotor.*
 
@@ -62,4 +62,4 @@ This website documents the design process, component selection, schematic design
 
 ## Team Website
 
-[Team 104 Final Project Report](INSERT-TEAM-WEBSITE-URL)
+[Team 104 Final Project Report](https://ras304-f26-team104.github.io/RAS304-F26-104/  )
