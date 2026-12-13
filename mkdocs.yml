@@ -78,6 +78,7 @@ extra:
 
 
 
+
 nav:
   - Welcome: index.md
 
@@ -102,6 +103,11 @@ nav:
   - 07 PCB Design:
       - PCB Design: 07-PCB-Design/PCB-Design.md
 
-  - Appendix: Appendix/
+  - 08 Hardware V2.0:
+      - Hardware V2.0: 08-Hardware-V2/Hardware-V2.md
+
+  - Appendix & Resources:
+      - Appendix & Resources: Appendix/Appendix.md
+
 
 
