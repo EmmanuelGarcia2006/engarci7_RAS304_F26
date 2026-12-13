@@ -1,275 +1,214 @@
 
-# Block Diagram
-
-<div style="background: linear-gradient(135deg, #8C1D40, #59112A); padding: 25px; border-radius: 10px; border-bottom: 5px solid #FFC627; color: white;">
-
-<h1 style="color: white; margin: 0;">
-Block Diagram & System Architecture
-</h1>
-
-<p style="color: #FFC627; font-size: 18px;">
-Gripper Actuation Node | Final Design
-</p>
-
-<p style="margin-bottom: 0;">
-Emmanuel Garcia | Team 104 | RAS 304 – Fall 2026
-</p>
-
-</div>
-
-## Introduction
-
-The Gripper Actuation Node is responsible for controlling the mechanical movement of the robotic gripper. The subsystem integrates a microcontroller, motor driver, DC gearmotor, power regulation circuitry, and communication interfaces.
-
-The purpose of this block diagram is to illustrate the final hardware architecture and explain how electrical power, control signals, communication, and mechanical movement are distributed throughout the subsystem.
-
-The design was updated throughout the semester to accommodate component availability, hardware modifications, software development, and team integration.
-
 ---
 
-## Final Block Diagram
+## Final System Architecture
 
-![Final Gripper Actuation Block Diagram](final-block-diagram.drawio.png)
+<div style="background: linear-gradient(135deg, #8C1D40, #59112A); padding: 20px; border-radius: 8px; border-bottom: 5px solid #FFC627; color: white;">
 
-*Figure 1. Final block diagram of the Gripper Actuation Node, illustrating power distribution, motor control, UART communication, and mechanical actuation.*
+<h2 style="color: white; margin: 0;">
+Final Gripper Actuation Node Architecture
+</h2>
 
-<div style="border-left: 5px solid #FFC627; background: rgba(255,198,39,0.08); padding: 18px; border-radius: 5px; margin: 20px 0;">
-
-<strong>Final Design Overview</strong>
-
-<p>
-The final architecture uses a PIC18F57Q43 Curiosity Nano microcontroller to control a FAN8100N H-bridge motor driver connected to a 12 V DC gearmotor. The subsystem also includes voltage regulation and a UART communication interface with the team's Bus Master and User Interface Node.
+<p style="color: #FFC627;">
+Team 104 | RAS 304 – Fall 2026
 </p>
 
 </div>
 
----
+### Original Block Diagram
 
-## System Specifications
+![Original Block Diagram](grip_node_block_diagram.png)
 
-<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(120px, 1fr)); gap: 12px; margin: 20px 0;">
+*Original system architecture developed during the initial design phase.*
 
-<div style="border: 1px solid #999; border-top: 4px solid #8C1D40; border-radius: 8px; padding: 15px; text-align: center;">
-<strong style="font-size: 24px;">12 V</strong><br>
-Rated Motor Voltage
-</div>
+### Revised Block Diagram
 
-<div style="border: 1px solid #999; border-top: 4px solid #FFC627; border-radius: 8px; padding: 15px; text-align: center;">
-<strong style="font-size: 24px;">108 RPM</strong><br>
-Rated Motor Speed
-</div>
+![Revised Block Diagram](final-block-diagram.drawio.png)
 
-<div style="border: 1px solid #999; border-top: 4px solid #8C1D40; border-radius: 8px; padding: 15px; text-align: center;">
-<strong style="font-size: 24px;">PWM</strong><br>
-Motor Control
-</div>
+*Revised system architecture developed during hardware development.*
 
-<div style="border: 1px solid #999; border-top: 4px solid #FFC627; border-radius: 8px; padding: 15px; text-align: center;">
-<strong style="font-size: 24px;">UART</strong><br>
-Communication
-</div>
+### Final Block Diagram
 
-</div>
+![Final System Architecture](final-block-diagram.drawio%20%281%29.png)
+
+*Final system architecture of the Gripper Actuation Node, including power distribution, motor control, UART communication, and emergency-stop functionality.*
+
+The final block diagram represents the updated hardware architecture developed throughout the semester. The system integrates the PIC18F57Q43 microcontroller, FAN8100N motor driver, 12 V DC gearmotor, voltage regulation circuitry, and communication with Sakiya's subsystem.
 
 ---
 
-## Hardware Architecture
+## System Architecture and Product Requirements
 
-### 1. DC Power Supply
+Each element of the final block diagram contributes to meeting the functional requirements of the Gripper Actuation Node.
 
-The DC power supply provides electrical energy to the Gripper Actuation Node. The power is distributed between the motor driver and the voltage regulation circuit.
-
-The selected DC gearmotor is rated for 12 V operation, while the microcontroller and supporting logic circuitry require a lower operating voltage.
-
-The power supply must provide sufficient current to support the motor during normal operation and startup.
-
-### 2. LM7805 Voltage Regulator
-
-The LM7805 voltage regulator is included in the hardware design to provide a regulated 5 V supply for compatible logic circuitry.
-
-Voltage regulation is important because the motor and microcontroller operate at different voltage levels. Providing an appropriate logic supply helps protect electronic components and supports reliable subsystem operation.
-
-### 3. PIC18F57Q43 Curiosity Nano
-
-The PIC18F57Q43 Curiosity Nano serves as the main controller of the Gripper Actuation Node.
-
-The microcontroller was configured using MPLAB Code Configurator (MCC) and programmed in embedded C using MPLAB X IDE.
-
-Its primary responsibilities include:
-
-- Generating PWM control signals.
-- Controlling the direction of the DC motor.
-- Implementing forward, reverse, and stop operations.
-- Managing motor operation timing.
-- Transmitting motor operation information through UART.
-- Supporting communication with the Bus Master Node.
-
-### 4. FAN8100N H-Bridge Motor Driver
-
-The FAN8100N H-bridge receives control signals from the PIC18F57Q43 and controls the electrical power delivered to the DC motor.
-
-The H-bridge allows the direction of current through the motor to be reversed, supporting both forward and reverse motor operation.
-
-PWM control allows the effective power delivered to the motor to be adjusted, supporting different operating conditions.
-
-The FAN8100N was implemented on an external breadboard and connected to the custom PCB because the originally selected L298HN motor driver was unavailable within the project timeline.
-
-### 5. DC Gearmotor
-
-The final actuator selected for the Gripper Actuation Node is the ES Motor 25SG-370CA-78-EN DC gearmotor.
-
-The motor converts electrical energy into mechanical movement, providing the actuation required to open and close the robotic gripper.
-
-| Motor Specification | Value |
-| :--- | :--- |
-| Manufacturer | ES Motor |
-| Model | 25SG-370CA-78-EN |
-| Rated Voltage | 12 V DC |
-| Rated Speed | 108 RPM |
-| Motor Type | DC Gearmotor |
-| Encoder | Integrated |
-| Direction Control | H-Bridge |
-| Power Control | PWM |
-
-The integrated encoder provides the capability for future speed and position feedback. Closed-loop encoder control is identified as a potential improvement for Hardware V2.0.
-
-### 6. Bus Master and User Interface Node
-
-The Gripper Actuation Node uses UART communication to exchange motor operation information with the Bus Master and User Interface Node developed by Sakiya.
-
-The communication interface was developed to transmit information such as motor direction, commanded PWM duty cycle, and motor operating status.
-
-This interface supports the integration of the individual subsystems and allows the Bus Master Node to monitor actuation information.
-
-### 7. Common Electrical Ground
-
-A common electrical ground provides a shared voltage reference between the microcontroller, motor driver, power supply, and communicating boards.
-
-Establishing a common ground is important for reliable control signals and UART communication.
-
-### 8. Mechanical Gripper Movement
-
-The DC gearmotor provides the mechanical output of the subsystem.
-
-Forward and reverse motor operation supports the intended opening and closing movements of the robotic gripper. The motor driver and microcontroller work together to control the direction and commanded power of the actuator.
-
----
-
-## Signal and Power Connections
-
-| Source | Destination | Connection | Purpose |
-| :--- | :--- | :--- | :--- |
-| DC Power Supply | Voltage Regulator | DC Power | Supplies the regulation circuit |
-| DC Power Supply | FAN8100N | Motor Supply | Provides motor operating power |
-| LM7805 | Logic Circuitry | Regulated Supply | Provides appropriate logic voltage |
-| PIC18F57Q43 | FAN8100N | PWM | Adjusts commanded motor power |
-| PIC18F57Q43 | FAN8100N | Direction Control | Controls forward and reverse operation |
-| FAN8100N | DC Gearmotor | Motor Outputs | Delivers electrical power to the motor |
-| PIC18F57Q43 | Bus Master Node | UART TX | Transmits motor operation information |
-| Subsystem Electronics | Common Ground | GND | Establishes a shared electrical reference |
-| DC Gearmotor | Robotic Gripper | Mechanical Output | Produces gripping and releasing movement |
-
----
-
-## Product Requirements and Design Justification
-
-Each element of the block diagram was selected to support the functional requirements of the team's robotic gripping system.
-
-| Block Diagram Element | Product Requirement Supported | Design Justification |
+| System Element | Function | Product Requirement Supported |
 | :--- | :--- | :--- |
-| DC Power Supply | Sufficient electrical power | Provides energy to operate the motor and supporting circuitry. |
-| LM7805 Voltage Regulator | Stable logic voltage | Provides regulated power for compatible electronic components. |
-| PIC18F57Q43 | Automated motor control | Executes the embedded software and generates motor control signals. |
-| FAN8100N H-Bridge | Bidirectional actuation | Allows the motor to operate in forward and reverse directions. |
-| PWM Control | Adjustable actuation | Adjusts commanded motor power for different operating conditions. |
-| DC Gearmotor | Mechanical gripping and releasing | Provides the mechanical movement required by the gripper. |
-| UART Communication | Subsystem integration | Supports transmission of motor operation information to the Bus Master Node. |
-| Common Ground | Reliable electrical communication | Provides a shared voltage reference for control and communication signals. |
-| Custom PCB | Hardware integration | Provides organized electrical connections and component mounting. |
-
-The combination of these components supports the team's objective of developing a robotic gripping system with electronically controlled actuation and communication between embedded subsystems.
+| 12 V Power Supply | Provides electrical power | Supply sufficient power to the motor and control circuitry |
+| Fuse | Provides overcurrent protection | Improve electrical protection |
+| Voltage Regulator | Converts the input voltage to the required logic voltage | Provide appropriate voltage for the control electronics |
+| PIC18F57Q43 | Executes embedded control firmware | Control motor operation and subsystem communication |
+| RA5 and RA6 | Generate direction and software PWM signals | Support bidirectional motor operation and duty cycle control |
+| FAN8100N | Controls electrical power delivered to the motor | Enable forward, reverse, and stop operations |
+| 12 V DC Gearmotor | Produces mechanical motion | Provide actuation for the gripping mechanism |
+| UART | Transfers commands and operating information | Support communication between team subsystems |
+| Sakiya's Board | Exchanges motor status and stop commands | Support coordinated subsystem operation |
+| Emergency Stop Button | Initiates an emergency-stop command | Provide a method for requesting motor shutdown |
 
 ---
 
-## Original Block Diagram
+## Power Distribution
 
-![Original Gripper Actuation Block Diagram](grip_node_block_diagram.png)
+The system was designed to operate from a 12 V DC power supply. The input power passes through a fuse before being distributed to the motor driver and voltage regulation circuitry.
 
-*Figure 2. Original Gripper Actuation block diagram developed during the initial design stage.*
+The FAN8100N receives the motor supply voltage, while the voltage regulator provides the intended logic supply voltage for the control electronics.
 
-The original block diagram represented the proposed hardware architecture at the beginning of the semester. As the project progressed, several components and implementation decisions were modified to accommodate hardware availability, PCB development, and system integration.
+Separating the motor supply from the regulated logic supply helps accommodate the different voltage requirements of the system components.
+
+---
+
+## Motor Control Architecture
+
+The PIC18F57Q43 microcontroller generates motor control signals using the RA5 and RA6 GPIO pins.
+
+These signals are transmitted to the FAN8100N motor driver, which controls the direction and operation of the 12 V DC gearmotor.
+
+The firmware was developed to support:
+
+- Forward motor operation.
+- Reverse motor operation.
+- Motor stopping.
+- Software PWM duty cycle control.
+- Communication of motor operating status.
+- Software emergency-stop functionality.
+
+The FAN8100N was implemented externally on a breadboard because the originally selected L298HN motor driver was unavailable within the project timeline.
+
+---
+
+## Communication Architecture
+
+UART communication was implemented to exchange information between the Gripper Actuation Node and Sakiya's subsystem.
+
+| Signal | PIC18F57Q43 Pin | Purpose |
+| :--- | :--- | :--- |
+| UART2 TX | RD2 | Transmit motor operating status |
+| UART2 RX | RD3 | Receive commands from the external subsystem |
+| GND | Ground | Provide a common electrical reference |
+| Forward Control | RA6 | Control forward motor operation |
+| Reverse Control | RA5 | Control reverse motor operation |
+
+The communication interface was designed to transmit motor operating information, including forward, reverse, and stop states.
+
+The UART interface also supports receiving the designated emergency-stop command from the external subsystem.
+
+---
+
+## Emergency Stop Architecture
+
+The emergency-stop button is connected to Sakiya's subsystem.
+
+When the emergency-stop button is pressed, the external subsystem is intended to transmit an emergency-stop command through UART to the Gripper Actuation Node.
+
+The final firmware is designed to disable the motor control outputs and latch the software emergency-stop condition until the microcontroller is reset.
+
+### Emergency Stop Signal Flow
+
+```mermaid
+flowchart TD
+    A[Emergency Stop Button] --> B[Sakiya's Board]
+    B --> C[UART Communication]
+    C --> D[PIC18F57Q43]
+    D --> E[Disable RA5 and RA6 Motor Commands]
+    E --> F[FAN8100N Motor Driver]
+    F --> G[Motor Drive Disabled]
+
+    style A fill:#D32F2F,color:#FFFFFF
+    style B fill:#E1D5F5,color:#222222
+    style C fill:#DCEBFA,color:#222222
+    style D fill:#8C1D40,color:#FFFFFF
+    style E fill:#FFC627,color:#222222
+    style F fill:#C8E6C9,color:#222222
+    style G fill:#D32F2F,color:#FFFFFF
+```
+
+This architecture represents the intended software emergency-stop functionality. It does not constitute an independently verified hardware emergency-stop safety circuit.
 
 ---
 
 ## Design Evolution
 
-<div style="border-left: 5px solid #8C1D40; background: rgba(140,29,64,0.06); padding: 18px; border-radius: 5px; margin: 20px 0;">
+The Gripper Actuation Node architecture evolved throughout the semester as component availability, hardware requirements, and team integration requirements changed.
 
-<strong>From Initial Concept to Final Prototype</strong>
+| Design Area | Final Design Decision | Reason for Change |
+| :--- | :--- | :--- |
+| Motor Driver | FAN8100N | Alternative selected because of L298HN availability constraints |
+| Motor | ES Motor 25SG-370CA-78-EN | Selected for the final motor configuration |
+| Power Supply | 12 V DC | Match the motor's rated operating voltage |
+| Motor Driver Integration | External breadboard | Accommodate the replacement motor driver without manufacturing a new PCB |
+| Motor Control | RA5 and RA6 | Support direction control and software PWM |
+| Communication | UART2 | Exchange operating information between team subsystems |
+| Emergency Stop | UART-based software command | Support coordinated motor shutdown requests |
+
+These design changes demonstrate the importance of adapting engineering solutions to practical hardware limitations, component availability, and system integration requirements.
+
+---
+
+## Block Diagram Color Legend
+
+| Color | System Category |
+| :--- | :--- |
+| 🟨 Gold | Power supply and protection |
+| 🟧 Orange | Voltage regulation |
+| Maroon | Microcontroller |
+| 🟦 Blue | Control and communication signals |
+| 🟩 Green | Motor actuation |
+| 🟥 Red | Emergency-stop functionality |
+| 🟪 Purple | External subsystem |
+
+---
+
+## Downloadable Block Diagram Resources
+
+<div style="border: 1px solid #999; border-top: 5px solid #8C1D40; border-radius: 8px; padding: 20px; margin: 20px 0;">
+
+<h3>Block Diagram Engineering Files</h3>
 
 <p>
-The final hardware architecture was developed through an iterative engineering design process. Component availability, electrical compatibility, manufacturing constraints, and hardware testing influenced the transition from the original proposed design to the final prototype.
+The following resources document the evolution of the Gripper Actuation Node architecture from the original design to the final system configuration.
 </p>
 
 </div>
 
-| Design Element | Original Design | Final Design | Reason for Change |
-| :--- | :--- | :--- | :--- |
-| Motor Driver | Cytron MD13S | FAN8100N | Evolution of the motor driver design and component availability |
-| PCB Motor Driver | L298HN | External FAN8100N | L298HN delivery constraints |
-| DC Motor | Pololu Gearmotor | ES Motor 25SG-370CA-78-EN | Final actuator selection |
-| Hardware Integration | Proposed integrated system | Custom PCB with external breadboard | Adaptation to replacement motor driver |
-| Communication | Proposed inter-node communication | UART interface | Integration with the Bus Master Node |
-| Motor Control | Proposed actuator control | PWM and direction control | Embedded software development |
-
-### Motor Driver Modification
-
-One of the most significant changes was the replacement of the L298HN motor driver with the FAN8100N.
-
-The L298HN was originally incorporated into the custom PCB design. However, the component was not available within the required project timeline. As a result, the FAN8100N was selected as an alternative and connected externally using a breadboard.
-
-This modification required reviewing component datasheets, adapting electrical connections, and modifying the embedded software.
-
-The experience demonstrated the importance of component availability, hardware compatibility, and flexibility during the engineering design process.
-
----
-
-## Design Limitations and Future Improvements
-
-Although the final architecture supports motor control development and subsystem integration, several improvements could be implemented in a future hardware revision.
-
-These improvements include:
-
-- Integrating the motor driver directly onto the PCB.
-- Reducing external wiring and breadboard connections.
-- Implementing closed-loop motor control using encoder feedback.
-- Adding motor current monitoring and overload protection.
-- Implementing and verifying emergency-stop functionality.
-- Improving communication reliability between subsystems.
-
-These potential improvements are discussed further in the Hardware V2.0 section of the individual datasheet.
-
----
-
-## Block Diagram Source Files
-
-The editable source files for the final block diagram are available below.
-
-[Download Final Block Diagram Source Files (.ZIP)](final-block-diagram.zip)
-
-The source file allows future engineers to review, modify, and expand the hardware architecture.
+| Resource | File Type | Download |
+| :--- | :--- | :--- |
+| Original Block Diagram | PNG | [View](grip_node_block_diagram.png) |
+| Revised Block Diagram | PNG | [View](final-block-diagram.drawio.png) |
+| Revised Block Diagram Source | ZIP | [Download](final-block-diagram.zip) |
+| Final System Architecture | PNG | [View](final-block-diagram.drawio%20%281%29.png) |
+| Final System Architecture Source | ZIP | [Download](final-block-diagram%20%281%29.zip) |
 
 ---
 
 ## Conclusion
 
-The final block diagram illustrates how the individual hardware components work together to support the Gripper Actuation Node.
+The final block diagram documents the electrical architecture, motor control system, power distribution, and communication interfaces of the Gripper Actuation Node.
 
-The combination of the PIC18F57Q43 microcontroller, FAN8100N motor driver, DC gearmotor, voltage regulation, and UART communication provides the foundation for electronically controlled gripper movement.
+Throughout the semester, the system architecture was modified to accommodate component availability, hardware development challenges, and team communication requirements.
 
-Updating the block diagram throughout the semester helped identify hardware requirements, document design modifications, and improve my understanding of embedded system architecture.
+This process improved my understanding of embedded system architecture, electrical integration, motor control, power distribution, and engineering design decisions.
 
-The final design also demonstrates the importance of adapting engineering decisions to practical hardware constraints while maintaining the intended functionality of the subsystem.
+---
+
+<div style="background: #8C1D40; color: white; padding: 18px; border-radius: 8px; border-bottom: 4px solid #FFC627; text-align: center;">
+
+<strong>Arizona State University</strong>
+
+<p style="color: #FFC627; margin-bottom: 0;">
+RAS 304 | Team 104 | Emmanuel Garcia | Fall 2026
+</p>
+
+</div>
+
 
 ---
 
