@@ -1,5 +1,5 @@
-# PCB Design
 
+# PCB Design
 
 <div style="background: linear-gradient(135deg, #8C1D40, #59112A); padding: 25px; border-radius: 10px; border-bottom: 5px solid #FFC627; color: white;">
 
@@ -17,7 +17,7 @@ Emmanuel Garcia | Team 104 | RAS 304 – Fall 2026
 
 </div>
 
-## Introduction
+## 1. Introduction
 
 The printed circuit board (PCB) for the Gripper Actuation Node was designed using KiCad. The purpose of the PCB is to integrate the microcontroller, motor control circuitry, power distribution, protection components, debugging features, and communication interfaces into a single hardware platform.
 
@@ -25,88 +25,114 @@ The PCB was developed to support the electrical and mechanical requirements of T
 
 ---
 
-## 1. PCB Design Specifications
+## 2. PCB Design Specifications
 
 | Specification | Description |
 | :--- | :--- |
 | Design Software | KiCad |
 | Subsystem | Gripper Actuation Node |
+| Team | 104 |
 | Microcontroller | PIC18F57Q43 Curiosity Nano |
 | Original Motor Driver | L298HN |
-| Final Motor Driver | FAN8100N |
+| Replacement Motor Driver | FAN8100N |
 | Motor Supply Design | 12 V DC |
 | Logic Supply Design | 5 V DC |
-| Communication | UART2 |
-| Motor Control | PWM and Direction Signals |
+| Communication Protocol | UART2 |
+| Motor Control | Software PWM and Direction Signals |
 | PCB Status | Manufactured |
+| Programming Software | MPLAB X IDE |
+| Programming Language | C |
 
 ---
 
-## 2. PCB Layout
+## 3. Manufactured PCB
+
+### Unpopulated PCB – Front View
+
+![Manufactured PCB Front View](manufactured-pcb-front.jpeg)
+
+*Figure 1. Front view of the manufactured Team 104 Gripper Actuation Node PCB before component installation.*
+
+The manufactured PCB contains the physical footprints and copper traces developed during the PCB design process.
+
+The board includes footprints for:
+
+- PIC18F57Q43 Curiosity Nano.
+- H-bridge motor driver.
+- Voltage regulator.
+- Power input connector.
+- Fuse.
+- Resistors and capacitors.
+- Debugging LEDs.
+- Pushbutton.
+- Communication connectors.
+- Electrical test points.
+
+The manufactured PCB provided the foundation for component installation, electrical testing, and embedded system integration.
+
+---
+
+## 4. PCB Layout
 
 The PCB layout was developed from the electrical schematic of the Gripper Actuation Node.
 
 Component placement and routing were organized to support power distribution, motor control, communication, and accessibility during hardware testing.
 
-The major considerations during PCB development included:
+### PCB Design Considerations
 
 - Separation of motor power and logic signals.
 - Accessible power and communication connectors.
-- Appropriate trace routing.
+- Appropriate copper trace routing.
 - Component placement and soldering accessibility.
-- Ground connections.
+- Common ground connections.
 - Accessible debugging test points.
 - Motor driver integration.
 - PCB manufacturing requirements.
 
 ### PCB Layout Document
 
-[View PCB Layout PDF](PCB_Grip_Actuation_Node.pdf)
+[View and Download PCB Layout PDF](PCB_Grip_Actuation_Node.pdf)
 
-<object data="../PCB_Grip_Actuation_Node.pdf" type="application/pdf" width="100%" height="550">
-<p><a href="../PCB_Grip_Actuation_Node.pdf">Open PCB Layout PDF</a></p>
-</object>
-
-*Figure 1. PCB layout documentation for the Gripper Actuation Node.*
+The downloadable PDF contains the PCB layout documentation developed for the Gripper Actuation Node.
 
 ---
 
-## 3. Electrical Schematic
+## 5. Electrical Schematic
 
 ![Final Electrical Schematic](final-schematic.png)
 
-*Figure 2. Latest electrical schematic revision.*
+*Figure 2. Latest electrical schematic revision of the Gripper Actuation Node.*
 
 The electrical schematic establishes the connections between the microcontroller, motor driver, power supply, debugging system, and external connectors.
 
-The latest schematic includes proposed improvements that may differ from the manufactured PCB.
+The latest schematic includes design revisions and proposed improvements that may differ from the originally manufactured PCB.
 
-[Download Electrical Schematic PDF](final-schematic.pdf)
+[Download Final Electrical Schematic PDF](final-schematic.pdf)
 
 ---
 
-## 4. Design Rule Check (DRC)
+## 6. Design Rule Check (DRC)
 
 ![KiCad Design Rule Check](Garcia_Emmanuel_DRC.png.png)
 
-*Figure 3. Design Rule Check documentation generated during PCB development.*
+*Figure 3. KiCad Design Rule Check documentation.*
 
-The Design Rule Check in KiCad was used to evaluate the PCB layout against electrical and manufacturing design constraints.
+The Design Rule Check was used to evaluate the PCB layout against electrical and manufacturing design constraints.
 
 The DRC process checks for potential issues such as:
 
 - Unconnected electrical nets.
-- Insufficient trace clearance.
+- Insufficient copper trace clearance.
 - Short circuits.
 - Incorrect footprint connections.
 - Routing violations.
 - PCB boundary violations.
 
-This process helps identify potential layout problems before PCB manufacturing.
+This process helps identify potential design problems before PCB manufacturing.
 
 ---
 
-## 5. Design for Manufacturing (DFM)
+## 7. Design for Manufacturing (DFM)
 
 ![Design for Manufacturing Verification](Garcia_Emmanuel_DFM.png.png)
 
@@ -121,31 +147,34 @@ Manufacturing considerations included:
 - Drill hole dimensions.
 - PCB dimensions.
 - Component pad geometry.
+- Solder mask clearances.
 - Manufacturing file compatibility.
 
-The DFM process provided additional verification before PCB fabrication.
+The DFM process provided additional design verification before PCB fabrication.
 
 ---
 
-## 6. PCB Assembly
+## 8. PCB Assembly
 
 After manufacturing, the custom PCB was used as the hardware platform for the Gripper Actuation Node.
 
-The assembly process involved installing electronic components, preparing electrical connections, and integrating the microcontroller with the motor control system.
+The assembly process involved preparing electrical connections, installing components, and integrating the microcontroller with the motor control system.
 
 The hardware development process included:
 
-- Component identification.
-- Component placement.
-- Soldering.
-- Electrical continuity checks.
-- Power supply troubleshooting.
-- Microcontroller programming.
-- External motor driver integration.
+1. Component identification.
+2. Component placement.
+3. Soldering.
+4. Electrical continuity checks.
+5. Power supply troubleshooting.
+6. Microcontroller programming.
+7. External motor driver integration.
+8. Motor control testing.
+9. Team communication development.
 
 ---
 
-## 7. Final Hardware Modification
+## 9. Final Hardware Modification
 
 <div style="border-left: 5px solid #FFC627; background: rgba(255,198,39,0.08); padding: 18px; border-radius: 5px; margin: 20px 0;">
 
@@ -173,32 +202,34 @@ The external motor driver allowed development of the motor control system to con
 
 ![Motor Driver Wiring](motor-driver-wiring.png)
 
-*Figure 6. External motor driver connections to the custom PCB.*
+*Figure 6. External motor driver wiring connections.*
 
-The replacement motor driver uses control signals generated by the PIC18F57Q43.
-
-| PIC Pin | Signal | Function |
-| :--- | :--- | :--- |
-| RA7 | PWM_OUT | Motor duty cycle control |
-| RA6 | DIR_1 | Motor direction control |
-| RA5 | DIR_2 | Motor direction control |
-| RD2 | UART2_TX | Serial transmission |
-| RD3 | UART2_RX | Serial reception |
-| GND | Ground | Common electrical reference |
+The replacement motor driver uses control signals generated by the PIC18F57Q43 microcontroller.
 
 The FAN8100N has a different pin configuration from the L298HN and therefore requires separate wiring connections.
 
 ---
 
-## 8. Final Prototype
+## 10. Microcontroller Pin Assignments
 
-![Final Gripper Actuation Prototype](../static/final-prototype.png)
+The following table describes the motor control and communication pins used by the final firmware.
 
-*Figure 7. Final Gripper Actuation prototype with the custom PCB, external motor driver, and DC gearmotor.*
+| PIC Pin | Signal | Function |
+| :--- | :--- | :--- |
+| RA6 | FWD | Forward motor control and software PWM |
+| RA5 | REV | Reverse motor control and software PWM |
+| RA7 | Unused | Configured as an input in the final firmware |
+| RD2 | UART2_TX | Serial data transmission |
+| RD3 | UART2_RX | Serial data reception |
+| GND | Ground | Common electrical reference |
 
-The final prototype integrates the custom PCB with the PIC18F57Q43 microcontroller, external FAN8100N motor driver, and ES Motor DC gearmotor.
+Software PWM is generated using the RA5 and RA6 motor direction outputs.
 
-### Final Hardware Components
+UART communication allows the Gripper Actuation Node to exchange information with the Bus Master and User Interface Node.
+
+---
+
+## 11. Final Hardware Components
 
 | Component | Description |
 | :--- | :--- |
@@ -209,106 +240,160 @@ The final prototype integrates the custom PCB with the PIC18F57Q43 microcontroll
 | Rated Motor Voltage | 12 V DC |
 | Rated Motor Speed | 108 RPM |
 | Encoder | Integrated motor encoder |
+| Voltage Regulator Design | LM7805 |
+| Communication | UART2 |
 | Programming Software | MPLAB X IDE and MCC |
 
 ---
 
-## 9. Hardware Testing and Troubleshooting
+## 12. Motor Control Implementation
 
-Hardware testing focused on evaluating the electrical connections, motor control signals, power distribution, and communication interface.
+The firmware was developed to control motor direction, motor stopping, and motor duty cycle.
 
-### Motor Control
-
-Firmware was developed to command the following motor operations:
-
-| Operation | Intended Function |
+| Motor Operation | Intended Function |
 | :--- | :--- |
-| Forward | Rotate motor in the forward direction |
-| Reverse | Rotate motor in the opposite direction |
+| Forward – 100% PWM | Forward rotation at full commanded duty cycle |
+| Reverse – 100% PWM | Reverse rotation at full commanded duty cycle |
+| Forward – 50% PWM | Forward rotation at reduced duty cycle |
+| Reverse – 50% PWM | Reverse rotation at reduced duty cycle |
 | Stop | Disable commanded motor movement |
-| PWM Control | Adjust commanded motor duty cycle |
+| Emergency Stop | Disable motor control outputs when the stop command is received |
 
-### Electrical Testing
+The motor control firmware uses timed forward, reverse, and stop sequences to demonstrate bidirectional motor control.
 
-Electrical troubleshooting included investigating:
-
-- 12 V motor supply connections.
-- 5 V logic supply connections.
-- Common ground connections.
-- Motor direction signals.
-- PWM output signals.
-- UART transmission signals.
-- External motor driver wiring.
-
-### Communication Testing
-
-UART2 was configured to communicate motor operating information to the team's Bus Master and User Interface Node.
-
-An oscilloscope was used during investigation of the UART transmission signal.
-
-The presence of electrical activity on the UART output does not independently confirm successful data reception. Additional end-to-end communication verification is required.
+Actual motor speed depends on mechanical loading, motor characteristics, and the supplied voltage.
 
 ---
 
-## 10. Engineering Challenges and Solutions
+## 13. Team System Integration
+
+The Gripper Actuation Node was developed to operate alongside the other subsystems of Team 104.
+
+UART communication was implemented to exchange motor operating information with the Bus Master and User Interface Node developed by Sakiya.
+
+The communication system was designed to support:
+
+- Forward motor status.
+- Reverse motor status.
+- Motor stop status.
+- Emergency-stop commands.
+
+The final firmware includes a software emergency-stop function that disables motor control outputs when the designated UART command is received.
+
+This software function is not an independently verified hardware safety system.
+
+Team 104 participated in a live system verification demonstration to present the integration of the individual subsystems.
+
+[View Team 104 Project Website](https://ras304-f26-team104.github.io/RAS304-F26-104/)
+
+---
+
+## 14. Hardware Testing and Verification
+
+Hardware development and troubleshooting focused on evaluating the electrical connections, motor control signals, power distribution, and communication interface.
+
+| Verification Item | Test Objective |
+| :--- | :--- |
+| Power Input | Verify the required input voltage |
+| Voltage Regulation | Verify regulated logic voltage |
+| Ground Continuity | Verify common ground connections |
+| Microcontroller Programming | Program the PIC18F57Q43 using MPLAB X |
+| Forward Motor Control | Demonstrate forward rotation |
+| Reverse Motor Control | Demonstrate reverse rotation |
+| Motor Stop | Demonstrate motor stopping |
+| Software PWM | Evaluate motor duty cycle control |
+| UART Communication | Evaluate communication between team nodes |
+| Emergency Stop | Evaluate the response to the UART stop command |
+
+The table identifies the verification objectives. It does not represent independently recorded passing results for every test.
+
+---
+
+## 15. Engineering Challenges and Solutions
 
 | Engineering Challenge | Design Response |
 | :--- | :--- |
 | L298HN component availability | Selected the FAN8100N as an alternative |
 | Different motor driver pin configuration | Developed external wiring connections |
 | Existing PCB footprint limitations | Implemented the motor driver on a breadboard |
-| Motor speed control | Developed PWM-based firmware |
+| Motor speed control | Developed software PWM firmware |
 | Motor direction control | Configured independent GPIO outputs |
-| UART communication troubleshooting | Investigated transmission signals using an oscilloscope |
+| UART communication troubleshooting | Investigated communication signals and wiring |
 | Power distribution troubleshooting | Investigated motor and logic supply connections |
+| Emergency-stop communication | Implemented UART-based software stop functionality |
 
 These challenges demonstrated the importance of component availability, electrical compatibility, hardware verification, and flexibility during embedded system development.
 
 ---
 
-## 11. PCB Design Improvements
+## 16. Gerber Manufacturing Files
+
+<div style="border: 1px solid #999; border-top: 5px solid #8C1D40; border-radius: 8px; padding: 20px; margin: 20px 0;">
+
+<h3>PCB Manufacturing Resources</h3>
+
+<p>
+The Gerber manufacturing archive contains the fabrication files for the custom Gripper Actuation Node PCB.
+</p>
+
+</div>
+
+Gerber manufacturing documentation describes the physical layers and drilling requirements used during PCB fabrication.
+
+The manufacturing archive provides the information needed to reproduce the PCB.
+
+[Download Gerber Manufacturing ZIP](Garcia_Emmanuel_TEAM104GRIP.zip)
+
+---
+
+## 17. PCB Design Improvements
 
 Future PCB revisions could improve the reliability, functionality, and integration of the Gripper Actuation Node.
 
 Recommended improvements include:
 
-- Integrating the selected motor driver directly onto the PCB.
-- Eliminating unnecessary external jumper wires.
-- Improving motor power distribution.
-- Using a more efficient voltage regulator.
-- Adding a verified motor current-sensing circuit.
-- Implementing motor overload protection.
-- Adding independent GPIO-controlled LED indicators.
-- Improving UART connector accessibility.
-- Adding dedicated UART test points.
-- Implementing closed-loop encoder feedback.
-- Developing and validating emergency-stop functionality.
+- Integrate the selected motor driver directly onto the PCB.
+- Eliminate unnecessary external jumper wires.
+- Improve motor power distribution.
+- Use a more efficient voltage regulator.
+- Implement a verified motor current-sensing circuit.
+- Implement motor overload protection.
+- Improve debugging LED functionality.
+- Improve UART connector accessibility.
+- Add dedicated UART test points.
+- Implement closed-loop encoder feedback.
+- Develop and validate independent emergency-stop protection.
+- Improve component placement and routing.
 
 These improvements would support a more integrated and reliable hardware design.
 
 ---
 
-## 12. Downloadable PCB Design Files
+## 18. Downloadable Engineering Files
 
 <div style="border: 1px solid #999; border-top: 5px solid #8C1D40; border-radius: 8px; padding: 20px; margin: 20px 0;">
 
-<h3>Engineering Design Resources</h3>
+<h3>Complete PCB Design Resources</h3>
 
-<p>The following files provide the electrical and PCB design documentation developed throughout the semester.</p>
+<p>
+The following files provide the PCB design, manufacturing, electrical schematic, and embedded software documentation developed throughout the semester.
+</p>
 
 </div>
 
 | Resource | File Type | Download |
 | :--- | :--- | :--- |
-| Final Editable KiCad Design Files | ZIP | [Download](final-kicad-project.zip) |
-| Previous PCB Design Archive | ZIP | [Download](Grip_Actuation_Node_newlayout.zip) |
-| PCB Layout | PDF | [Download](PCB_Grip_Actuation_Node.pdf) |
+| PCB Layout Document | PDF | [Download](PCB_Grip_Actuation_Node.pdf) |
+| PCB Design Archive | ZIP | [Download](Grip_Actuation_Node_newlayout.zip) |
+| Gerber Manufacturing Files | ZIP | [Download](Garcia_Emmanuel_TEAM104GRIP.zip) |
 | Final Electrical Schematic | PDF | [Download](final-schematic.pdf) |
-| Previous Electrical Schematic | PDF | [Download](NEW_Grip_Actuation_Node.pdf) |
+| Final Schematic Image | PNG | [View](final-schematic.png) |
 | Design Rule Check | PNG | [View](Garcia_Emmanuel_DRC.png.png) |
-| Manufacturing Verification | PNG | [View](Garcia_Emmanuel_DFM.png.png) |
-
-The final KiCad archive contains the editable schematic and PCB layout files.
+| Design for Manufacturing | PNG | [View](Garcia_Emmanuel_DFM.png.png) |
+| Manufactured PCB Front | JPEG | [View](manufactured-pcb-front.jpeg) |
+| FAN8100N Breadboard | PNG | [View](fan8100n-breadboard.png) |
+| Motor Driver Wiring | PNG | [View](motor-driver-wiring.png) |
+| MPLAB X Project | ZIP | [Download](GRIPPERPROJECT.X.zip) |
 
 ---
 
@@ -318,6 +403,18 @@ The PCB development process provided practical experience in electrical design, 
 
 The transition from the L298HN to the external FAN8100N demonstrated the importance of adapting engineering designs to component availability and hardware constraints.
 
-Throughout this project, I improved my understanding of KiCad, PCB manufacturing, motor control, electrical troubleshooting, and microcontroller programming.
+Throughout this project, I improved my understanding of KiCad, PCB manufacturing, motor control, electrical troubleshooting, UART communication, and microcontroller programming.
 
 Future hardware revisions should focus on improving motor driver integration, electrical protection, power efficiency, and communication reliability.
+
+---
+
+<div style="background: #8C1D40; color: white; padding: 18px; border-radius: 8px; border-bottom: 4px solid #FFC627; text-align: center;">
+
+<strong>Arizona State University</strong>
+
+<p style="color: #FFC627; margin-bottom: 0;">
+RAS 304 | Team 104 | Emmanuel Garcia | Fall 2026
+</p>
+
+</div>
