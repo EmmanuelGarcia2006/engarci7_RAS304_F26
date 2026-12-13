@@ -76,6 +76,7 @@ extra:
       name: Team 104 Project Website
 
 
+
 nav:
   - Welcome: index.md
 
@@ -90,13 +91,15 @@ nav:
 
   - 04 Schematic:
       - Schematic Design: 04-Schematic/schematic.md
-      - PCB Design: 04-Schematic/pcb.md
 
   - 05 Power Budget:
       - Power Budget: 05-Power-Budget/Power-Budget.md
 
   - 06 Microcontroller Code:
       - Microcontroller Code: 06-Microcontroller-Code/Microcontroller-Code.md
+
+  - 07 PCB Design:
+      - PCB Design: 07-PCB-Design/PCB-Design.md
 
   - Appendix: Appendix/
 
