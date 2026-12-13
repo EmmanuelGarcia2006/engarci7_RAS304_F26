@@ -75,6 +75,7 @@ extra:
       link: https://ras304-f26-team104.github.io/RAS304-F26-104/
       name: Team 104 Project Website
 
+
 nav:
   - Welcome: index.md
 
@@ -91,6 +92,11 @@ nav:
       - Schematic Design: 04-Schematic/schematic.md
       - PCB Design: 04-Schematic/pcb.md
 
-  - 05 Power Budget: 05-Power-Budget/
+  - 05 Power Budget:
+      - Power Budget: 05-Power-Budget/Power-Budget.md
+
+  - 06 Microcontroller Code:
+      - Microcontroller Code: 06-Microcontroller-Code/Microcontroller-Code.md
 
   - Appendix: Appendix/
+
