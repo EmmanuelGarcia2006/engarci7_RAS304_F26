@@ -51,7 +51,15 @@ The PCB was developed to support the electrical and mechanical requirements of T
 
 ![Manufactured PCB Front View](manufactured-pcb-front.jpeg)
 
-*Figure 1. Front view of the manufactured Team 104 Gripper Actuation Node PCB before component installation.*
+*Figure 1(a). Front view of the manufactured Team 104 Gripper Actuation Node PCB before component installation.*
+
+### Manufactured PCB – Back View
+
+![Manufactured PCB Back View](manufactured-pcb-back.jpeg)
+
+*Figure 1(b). Back view of the manufactured Team 104 Gripper Actuation Node PCB.*
+
+The front and back photographs document the physical PCB manufactured from the original KiCad design.
 
 The manufactured PCB contains the physical footprints and copper traces developed during the PCB design process.
 
@@ -391,6 +399,7 @@ The following files provide the PCB design, manufacturing, electrical schematic,
 | Design Rule Check | PNG | [View](Garcia_Emmanuel_DRC.png.png) |
 | Design for Manufacturing | PNG | [View](Garcia_Emmanuel_DFM.png.png) |
 | Manufactured PCB Front | JPEG | [View](manufactured-pcb-front.jpeg) |
+| Manufactured PCB Back | JPEG | [View](manufactured-pcb-back.jpeg) |
 | FAN8100N Breadboard | PNG | [View](fan8100n-breadboard.png) |
 | Motor Driver Wiring | PNG | [View](motor-driver-wiring.png) |
 | MPLAB X Project | ZIP | [Download](GRIPPERPROJECT.X.zip) |
